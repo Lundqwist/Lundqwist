@@ -1,31 +1,50 @@
 # Hi, I'm Bjarne 👋
 
-**C# / .NET & Unity developer · 10 years teaching programming and game development · open to remote work**
+**C# / .NET full-stack developer · 10 years teaching programming and game development · open to remote work**
 
-I've spent the last decade teaching programming, game development and digital media to upper secondary and adult students in Sweden. I designed and led full programmes, including a game-focused fourth-year engineering programme. My students won national game development awards, and I was twice nominated for Sweden's Teacher of the Year.
+I build web applications, apps and games, mostly in C# and .NET, and I run them myself on servers at home.
 
-Right now I'm studying **Full-Stack C# .NET** at Lexicon and **C++** at YrkesAkademin. Before teaching, I worked in IT and network operations for more than ten years, running international server infrastructure and working as a network operations engineer at Telia.
+Before that I spent a decade teaching programming, game development and digital media to upper secondary and adult students in Sweden. I designed and led full programmes, including a game-focused fourth-year engineering programme. My students won national game development awards, and I was twice nominated for Sweden's Teacher of the Year. Before teaching, I worked in IT and network operations, running servers for a company with offices in four countries and working as a network operations engineer at Telia.
+
+Right now I'm studying **Full-Stack C# .NET** at Lexicon and **C++** at YrkesAkademin.
 
 ## 🔍 Looking for
 
 Fully remote roles, anywhere in the world:
-- Technical education, curriculum development and developer training
 - C# / .NET and Unity development
+- Technical education, curriculum development and developer training
 
-## 🛠️ Tech
+## 🏗️ Architectures I've built
 
-- **Languages:** C#, C++, Python, HTML/CSS
-- **Frameworks & tools:** .NET, Unity, Git, Visual Studio
-- **AI:** local models with Ollama, RAG, voice assistants, agents with tools, evaluation with promptfoo
-- **Other:** game programming, level design, 2D/3D animation, embedded programming
-- **Infrastructure:** Windows Server, Linux, networking
+| Project | How it's put together |
+|---|---|
+| **[lundqwist.se](https://lundqwist.se)**<br>[source](https://github.com/Lundqwist/Website2.0) | **A new site in front of the old one.** An ASP.NET Core 8 minimal API serves a React front end that is pre-rendered at build time, and passes the old addresses on to the first version of the site with YARP. The two apps share one MariaDB database, where each table has one owner. The README explains the design decisions and what each one costs. |
+| **[Bacchus Shipping](https://lundqwist.se/bacchusshipping/)**<br>[source](https://github.com/Lundqwist/Bacchus-Shipping) | **Web API and single-page app.** A drinks shop with home delivery, built by a team of three: ASP.NET Core on .NET 10, EF Core, MySQL, React and TypeScript. It has role-based access for customers, staff and drivers, and the business rules are covered by xUnit tests. I also [deployed it to Azure](https://github.com/Lundqwist/Bacchus-Shipping/pull/48) with GitHub Actions and no stored passwords; the live demo now runs on my own server. |
+| **[LunaReader](https://lundqwist.se/portfolio/lunareader)**<br>private repo | **One shared core, three apps.** A comic and book reader where the logic lives in a tested .NET 10 library. On top of it are Android and Windows apps in .NET MAUI and a VR app for the Valve Index in StereoKit. |
+| **[Urworld](https://urworld.lundqwist.se)**<br>private repo | **Data-driven and moddable.** A 3D RPG in Godot 4, made with Andreas Johansson. All content is JSON with namespaced IDs, the base game is itself a mod, and other mods are written in Lua. It is designed around an authoritative server. The first single-player test is playable; multiplayer is still to come. |
+| **[AI Workbench](https://github.com/Lundqwist/AiProjects)** | **Local AI with a router and experts.** A Windows program in Python (PySide6) where a router sends each question to the right local model with only the tools it needs. It does RAG with cited sources, voice, invoice reading and web research. Actions outside a safe list need a click on screen, and promptfoo tests check the answers. |
+| **[Network Dashboard](https://github.com/Lundqwist/NetworkDashboard)** | **Agents and a central server.** Small Python agents report from each machine to a Node.js server that keeps all credentials away from the browser. A [Samsung TV app](https://github.com/Lundqwist/TvDashboard) reads the same data through a read-only feed. |
 
-## 📂 What's here
+## 🛠️ Skills
 
-- **[AI Workbench](https://github.com/Lundqwist/AiProjects):** a Windows program (Python, PySide6) that runs AI entirely on my own PC with Ollama: answers from my own documents with sources, invoice PDFs and photos turned into checked spreadsheet rows, cited research reports from the web, and a voice assistant woken with "Hey Luna" that can run the TV and asks on screen before doing anything more. Test suites with promptfoo.
-- **[Website2.0](https://github.com/Lundqwist/Website2.0):** the source for [lundqwist.se](https://lundqwist.se): an ASP.NET Core 8 API with Entity Framework Core and MariaDB and a React (Vite) front end, which also serves the first version of the site (ASP.NET Core MVC, with its admin area) behind a YARP proxy. Self-hosted in Docker on a Synology NAS.
-- **Lexicon Full-Stack course projects:** C# console and web applications, including inventory management, asset tracking and a team-built package tracking site
-- More Unity, game development and C++ projects on the way
+- **Languages:** C#, TypeScript/JavaScript, Python, SQL, C++, Lua, GDScript, HTML/CSS
+- **Back end:** ASP.NET Core (minimal APIs, Web API, MVC), Entity Framework Core, YARP, cookie authentication and role-based access
+- **Front end and apps:** React, Vite, Tailwind CSS, .NET MAUI (Android and Windows), WinForms, StereoKit (VR)
+- **Databases:** MySQL/MariaDB, SQL Server, SQLite
+- **Testing:** xUnit, promptfoo for AI answers
+- **Cloud and operations:** Docker, GitHub Actions, Azure App Service and Azure SQL, Linux, Windows Server, networking, WireGuard, reverse proxies and HTTPS
+- **AI:** RAG, agents with tools, local models with Ollama, speech recognition and voices, evaluation. I also use Claude Code as a development tool, with review and tests
+- **Games:** Unity, Godot, game programming, level design, 2D/3D animation
+- **Teaching:** course and programme design, mentoring, explaining complicated things so they make sense
+
+## 📂 More projects
+
+- **[Smart Asset Tracking](https://github.com/Lundqwist/Smart-Asset-Tracking):** a .NET 10 console app with EF Core and SQL Server: roles, currencies, reports and 54 tests
+- **[SQL First](https://github.com/Lundqwist/SQL_First):** a school manager where every database call is hand-written SQL, with no ORM
+- **[StoryMaker](https://github.com/Lundqwist/StoryMaker)** and **[Lunar Journal](https://github.com/Lundqwist/LunarJournal):** a World of Warcraft addon in Lua that records your adventures, and a Windows program in C# that has an AI of your choice turn them into a story
+- **[LunaDisplay](https://lundqwist.se/portfolio/lunadisplay):** a picture-frame app in .NET MAUI that gives every image its fair turn (private repo)
+
+There is more in [my portfolio](https://lundqwist.se/portfolio).
 
 ## 📫 Contact
 
