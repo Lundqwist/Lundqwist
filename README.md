@@ -1,6 +1,6 @@
 # Hi, I'm Bjarne 👋
 
-**C# / .NET full-stack developer · 10 years teaching programming and game development · open to remote work**
+**C# / .NET full-stack developer · 10 years teaching programming and game development · open to remote work and relocation**
 
 I build web applications, apps and games, mostly in C# and .NET, and I run them myself on servers at home.
 
@@ -10,7 +10,7 @@ Right now I'm studying **Full-Stack C# .NET** at Lexicon and **C++** at YrkesAka
 
 ## 🔍 Looking for
 
-Fully remote roles, anywhere in the world:
+Remote roles anywhere in the world are my first choice, and I'm open to relocating within Sweden or abroad for the right office job:
 - C# / .NET and Unity development
 - Technical education, curriculum development and developer training
 
