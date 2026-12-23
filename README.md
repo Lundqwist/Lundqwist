@@ -2,6 +2,8 @@
 
 **C# / .NET full-stack developer · 10 years teaching programming and game development · open to remote work and relocation**
 
+📁 **[See my portfolio on lundqwist.se](https://lundqwist.se/portfolio)**
+
 I build web applications, apps and games, mostly in C# and .NET, and I run them myself on servers at home.
 
 Before that I spent a decade teaching programming, game development and digital media to upper secondary and adult students in Sweden. I designed and led full programmes, including a game-focused fourth-year engineering programme. My students won national game development awards, and I was twice nominated for Sweden's Teacher of the Year. Before teaching, I worked in IT and network operations, running servers for a company with offices in four countries and working as a network operations engineer at Telia.
@@ -18,8 +20,9 @@ Remote roles anywhere in the world are my first choice, and I'm open to relocati
 
 | Project | How it's put together |
 |---|---|
-| **[lundqwist.se](https://lundqwist.se)**<br>[source](https://github.com/Lundqwist/Website2.0) | **A new site in front of the old one.** An ASP.NET Core 8 minimal API serves a React front end that is pre-rendered at build time, and passes the old addresses on to the first version of the site with YARP. The two apps share one MariaDB database, where each table has one owner. The README explains the design decisions and what each one costs. |
-| **[Bacchus Shipping](https://lundqwist.se/bacchusshipping/)**<br>[source](https://github.com/Lundqwist/Bacchus-Shipping) | **Web API and single-page app.** A drinks shop with home delivery, built by a team of three: ASP.NET Core on .NET 10, EF Core, MySQL, React and TypeScript. It has role-based access for customers, staff and drivers, and the business rules are covered by xUnit tests. I also [deployed it to Azure](https://github.com/Lundqwist/Bacchus-Shipping/pull/48) with GitHub Actions and no stored passwords; the live demo now runs on my own server. |
+| **[lundqwist.se](https://lundqwist.se)**<br>[source](https://github.com/Lundqwist/Website2.0) | **One small app, pre-rendered.** An ASP.NET Core 10 API with EF Core and MySQL serves a React front end that is pre-rendered at build time, self-hosted in Docker on a NAS. It replaced my first MVC site in stages, with the old addresses redirected. The README explains how it works. |
+| **[LunaStudy](https://lundqwist.se/portfolio/lunastudy)**<br>[source](https://github.com/Lundqwist/LunaStudy) | **A tested core behind a web-style desktop app.** A study program for certification exams in .NET 10, WPF and Blazor Hybrid. Study material is plain Markdown, and a local model in Ollama can write new questions, each checked by a second pass before it is used. |
+| **[Bacchus Shipping](https://lundqwist.se/portfolio/bacchus-shipping)**<br>[source](https://github.com/Lundqwist/Bacchus-Shipping) | **Web API and single-page app.** A drinks shop with home delivery, built by a team of three: ASP.NET Core on .NET 10, EF Core, MySQL, React and TypeScript. It has role-based access for customers, staff and drivers, and the business rules are covered by xUnit tests. I also [deployed it to Azure](https://github.com/Lundqwist/Bacchus-Shipping/pull/48) with GitHub Actions and no stored passwords; the demo is now offline. |
 | **[LunaReader](https://lundqwist.se/portfolio/lunareader)**<br>private repo | **One shared core, three apps.** A comic and book reader where the logic lives in a tested .NET 10 library. On top of it are Android and Windows apps in .NET MAUI and a VR app for the Valve Index in StereoKit. |
 | **[Urworld](https://urworld.lundqwist.se)**<br>private repo | **Data-driven and moddable.** A 3D RPG in Godot 4, made with Andreas Johansson. All content is JSON with namespaced IDs, the base game is itself a mod, and other mods are written in Lua. It is designed around an authoritative server. The first single-player test is playable; multiplayer is still to come. |
 | **[AI Workbench](https://github.com/Lundqwist/AiProjects)** | **Local AI with a router and experts.** A Windows program in Python (PySide6) where a router sends each question to the right local model with only the tools it needs. It does RAG with cited sources, voice, invoice reading and web research. Actions outside a safe list need a click on screen, and promptfoo tests check the answers. |
@@ -29,7 +32,7 @@ Remote roles anywhere in the world are my first choice, and I'm open to relocati
 
 - **Languages:** C#, TypeScript/JavaScript, Python, SQL, C++, Lua, GDScript, HTML/CSS
 - **Back end:** ASP.NET Core (minimal APIs, Web API, MVC), Entity Framework Core, YARP, cookie authentication and role-based access
-- **Front end and apps:** React, Vite, Tailwind CSS, .NET MAUI (Android and Windows), WinForms, StereoKit (VR)
+- **Front end and apps:** React, Vite, Tailwind CSS, .NET MAUI (Android and Windows), Blazor Hybrid, WPF, WinForms, StereoKit (VR)
 - **Databases:** MySQL/MariaDB, SQL Server, SQLite
 - **Testing:** xUnit, promptfoo for AI answers
 - **Cloud and operations:** Docker, GitHub Actions, Azure App Service and Azure SQL, Linux, Windows Server, networking, WireGuard, reverse proxies and HTTPS
